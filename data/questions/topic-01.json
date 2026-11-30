@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Qual componente executa o bytecode?",
+    "options": [
+      "Editor de texto",
+      "JDK apenas",
+      "Scanner",
+      "JVM"
+    ],
+    "correct": 3,
+    "sourcePage": 7,
+    "explanation": "JVM"
+  },
+  {
+    "text": "O que resulta da compilação do código Java?",
+    "options": [
+      "Diagrama UML",
+      "Arquivo de configuração",
+      "Bytecode",
+      "Código HTML"
+    ],
+    "correct": 2,
+    "sourcePage": 6,
+    "explanation": "Bytecode"
+  },
+  {
+    "text": "Qual pacote inclui compilador e ferramentas de desenvolvimento?",
+    "options": [
+      "Scanner",
+      "Editor de texto",
+      "JVM isolada",
+      "JDK"
+    ],
+    "correct": 3,
+    "sourcePage": 7,
+    "explanation": "JDK"
+  },
+  {
+    "text": "Qual comando verifica a versão do compilador?",
+    "options": [
+      "java -compile",
+      "jdk -check",
+      "javac -version",
+      "scanner -version"
+    ],
+    "correct": 2,
+    "sourcePage": 8,
+    "explanation": "javac -version"
+  },
+  {
+    "text": "Como o material caracteriza a tipagem Java?",
+    "options": [
+      "Sem tipos",
+      "Exclusivamente dinâmica",
+      "Somente textual",
+      "Fortemente tipada"
+    ],
+    "correct": 3,
+    "sourcePage": 5,
+    "explanation": "Fortemente tipada"
+  },
+  {
+    "text": "Qual lema expressa a portabilidade Java?",
+    "options": [
+      "Compile Every Time",
+      "Run Without Code",
+      "Write Only for Windows",
+      "Write Once, Run Anywhere"
+    ],
+    "correct": 3,
+    "sourcePage": 6,
+    "explanation": "Write Once, Run Anywhere"
+  }
+]

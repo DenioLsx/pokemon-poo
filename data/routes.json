@@ -1,0 +1,434 @@
+{
+    "r01": {
+        "name": "Rota 01",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 19,
+                "weight": 1
+            },
+            {
+                "id": 16,
+                "weight": 1
+            }
+        ]
+    },
+    "viridian": {
+        "name": "Floresta de Viridian",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 10,
+                "weight": 35
+            },
+            {
+                "id": 13,
+                "weight": 35
+            },
+            {
+                "id": 11,
+                "weight": 15
+            },
+            {
+                "id": 14,
+                "weight": 10
+            },
+            {
+                "id": 25,
+                "weight": 5
+            }
+        ]
+    },
+    "r03": {
+        "name": "Rota 03",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 21,
+                "weight": 1
+            },
+            {
+                "id": 39,
+                "weight": 1
+            },
+            {
+                "id": 32,
+                "weight": 1
+            }
+        ]
+    },
+    "moon": {
+        "name": "Mt. Moon",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 41,
+                "weight": 1
+            },
+            {
+                "id": 74,
+                "weight": 1
+            },
+            {
+                "id": 46,
+                "weight": 1
+            },
+            {
+                "id": 35,
+                "weight": 1
+            }
+        ]
+    },
+    "r05": {
+        "name": "Rotas 05 e 06",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 52,
+                "weight": 1
+            },
+            {
+                "id": 16,
+                "weight": 1
+            },
+            {
+                "id": 43,
+                "weight": 1
+            }
+        ]
+    },
+    "anne": {
+        "name": "S.S. Anne",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 66,
+                "weight": 1
+            },
+            {
+                "id": 72,
+                "weight": 1
+            },
+            {
+                "id": 90,
+                "weight": 1
+            }
+        ]
+    },
+    "r09": {
+        "name": "Rota 09",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 23,
+                "weight": 1
+            },
+            {
+                "id": 21,
+                "weight": 1
+            },
+            {
+                "id": 27,
+                "weight": 1
+            }
+        ]
+    },
+    "rock": {
+        "name": "Rock Tunnel",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 41,
+                "weight": 1
+            },
+            {
+                "id": 66,
+                "weight": 1
+            },
+            {
+                "id": 74,
+                "weight": 1
+            },
+            {
+                "id": 95,
+                "weight": 1
+            }
+        ]
+    },
+    "r07": {
+        "name": "Rotas 07 e 08",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 37,
+                "weight": 1
+            },
+            {
+                "id": 58,
+                "weight": 1
+            },
+            {
+                "id": 52,
+                "weight": 1
+            }
+        ]
+    },
+    "tower": {
+        "name": "Pokémon Tower",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 92,
+                "weight": 1
+            },
+            {
+                "id": 93,
+                "weight": 1
+            },
+            {
+                "id": 104,
+                "weight": 1
+            }
+        ]
+    },
+    "rocket": {
+        "name": "Esconderijo Rocket",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 109,
+                "weight": 1
+            },
+            {
+                "id": 88,
+                "weight": 1
+            },
+            {
+                "id": 20,
+                "weight": 1
+            }
+        ]
+    },
+    "r12": {
+        "name": "Rotas 12 a 15",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 44,
+                "weight": 1
+            },
+            {
+                "id": 48,
+                "weight": 1
+            },
+            {
+                "id": 17,
+                "weight": 1
+            }
+        ]
+    },
+    "safari": {
+        "name": "Safari Zone",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 33,
+                "weight": 1
+            },
+            {
+                "id": 102,
+                "weight": 1
+            },
+            {
+                "id": 128,
+                "weight": 1
+            },
+            {
+                "id": 123,
+                "weight": 1
+            }
+        ]
+    },
+    "silph": {
+        "name": "Silph Co.",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 81,
+                "weight": 1
+            },
+            {
+                "id": 101,
+                "weight": 1
+            },
+            {
+                "id": 42,
+                "weight": 1
+            },
+            {
+                "id": 24,
+                "weight": 1
+            }
+        ]
+    },
+    "dojo": {
+        "name": "Fighting Dojo",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 67,
+                "weight": 1
+            },
+            {
+                "id": 106,
+                "weight": 1
+            },
+            {
+                "id": 107,
+                "weight": 1
+            }
+        ]
+    },
+    "sea": {
+        "name": "Rotas 19 e 20",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 72,
+                "weight": 1
+            },
+            {
+                "id": 73,
+                "weight": 1
+            },
+            {
+                "id": 116,
+                "weight": 1
+            }
+        ]
+    },
+    "seafoam": {
+        "name": "Seafoam Islands",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 86,
+                "weight": 1
+            },
+            {
+                "id": 87,
+                "weight": 1
+            },
+            {
+                "id": 90,
+                "weight": 1
+            },
+            {
+                "id": 55,
+                "weight": 1
+            }
+        ]
+    },
+    "mansion": {
+        "name": "Pokémon Mansion",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 58,
+                "weight": 1
+            },
+            {
+                "id": 77,
+                "weight": 1
+            },
+            {
+                "id": 109,
+                "weight": 1
+            },
+            {
+                "id": 89,
+                "weight": 1
+            }
+        ]
+    },
+    "r21": {
+        "name": "Rota 21",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 114,
+                "weight": 1
+            },
+            {
+                "id": 72,
+                "weight": 1
+            },
+            {
+                "id": 17,
+                "weight": 1
+            }
+        ]
+    },
+    "r23": {
+        "name": "Rota 23",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 22,
+                "weight": 1
+            },
+            {
+                "id": 24,
+                "weight": 1
+            },
+            {
+                "id": 57,
+                "weight": 1
+            }
+        ]
+    },
+    "victory": {
+        "name": "Victory Road",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 67,
+                "weight": 1
+            },
+            {
+                "id": 75,
+                "weight": 1
+            },
+            {
+                "id": 105,
+                "weight": 1
+            },
+            {
+                "id": 95,
+                "weight": 1
+            }
+        ]
+    },
+    "cerulean": {
+        "name": "Cerulean Cave",
+        "battles": 5,
+        "pokemon": [
+            {
+                "id": 202,
+                "weight": 1
+            },
+            {
+                "id": 64,
+                "weight": 1
+            },
+            {
+                "id": 82,
+                "weight": 1
+            },
+            {
+                "id": 132,
+                "weight": 1
+            }
+        ]
+    }
+}

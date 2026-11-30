@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Qual operador compara idade com um limite incluindo igualdade?",
+    "options": [
+      "!=",
+      "<",
+      ">=",
+      "="
+    ],
+    "correct": 2,
+    "sourcePage": 25,
+    "explanation": ">="
+  },
+  {
+    "text": "Qual operador é usado para calcular o dobro?",
+    "options": [
+      "%",
+      "-",
+      "/",
+      "*"
+    ],
+    "correct": 3,
+    "sourcePage": 34,
+    "explanation": "*"
+  },
+  {
+    "text": "Qual expressão testa se idade é pelo menos 18?",
+    "options": [
+      "idade >= 18",
+      "idade < 18",
+      "idade != 18",
+      "idade == 0"
+    ],
+    "correct": 0,
+    "sourcePage": 25,
+    "explanation": "idade >= 18"
+  },
+  {
+    "text": "Qual resultado de numero * 2 se numero vale 4?",
+    "options": [
+      "6",
+      "8",
+      "4",
+      "2"
+    ],
+    "correct": 1,
+    "sourcePage": 34,
+    "explanation": "8"
+  },
+  {
+    "text": "Qual resultado de 17 >= 18?",
+    "options": [
+      "true",
+      "18",
+      "17",
+      "false"
+    ],
+    "correct": 3,
+    "sourcePage": 25,
+    "explanation": "false"
+  },
+  {
+    "text": "Qual resultado de 18 >= 18?",
+    "options": [
+      "false",
+      "36",
+      "true",
+      "0"
+    ],
+    "correct": 2,
+    "sourcePage": 25,
+    "explanation": "true"
+  }
+]

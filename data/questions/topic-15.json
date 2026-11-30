@@ -1,0 +1,86 @@
+[
+  {
+    "text": "Qual bloco contém código que pode lançar exceção?",
+    "options": [
+      "switch",
+      "finally",
+      "try",
+      "catch"
+    ],
+    "correct": 2,
+    "sourcePage": 230,
+    "explanation": "try"
+  },
+  {
+    "text": "Qual bloco captura e trata exceções?",
+    "options": [
+      "try",
+      "static",
+      "catch",
+      "class"
+    ],
+    "correct": 2,
+    "sourcePage": 230,
+    "explanation": "catch"
+  },
+  {
+    "text": "Qual bloco é destinado à liberação de recursos?",
+    "options": [
+      "case",
+      "finally",
+      "import",
+      "new"
+    ],
+    "correct": 1,
+    "sourcePage": 230,
+    "explanation": "finally"
+  },
+  {
+    "text": "Quando ocorre a verificação de checked segundo a tabela?",
+    "options": [
+      "Somente execução",
+      "Modelagem UML",
+      "Instalação",
+      "Compilação"
+    ],
+    "correct": 3,
+    "sourcePage": 235,
+    "explanation": "Compilação"
+  },
+  {
+    "text": "Qual categoria não exige tratamento ou declaração obrigatória?",
+    "options": [
+      "Nenhuma",
+      "Todas",
+      "Unchecked",
+      "Checked"
+    ],
+    "correct": 2,
+    "sourcePage": 235,
+    "explanation": "Unchecked"
+  },
+  {
+    "text": "Qual prática deve ser evitada?",
+    "options": [
+      "Mensagem amigável",
+      "catch vazio",
+      "Tratar falhas",
+      "Registrar detalhes em log"
+    ],
+    "correct": 1,
+    "sourcePage": 240,
+    "explanation": "catch vazio"
+  },
+  {
+    "text": "Qual é a raiz da hierarquia apresentada?",
+    "options": [
+      "String",
+      "Throwable",
+      "RuntimeException",
+      "Scanner"
+    ],
+    "correct": 1,
+    "sourcePage": 244,
+    "explanation": "Throwable"
+  }
+]

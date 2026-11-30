@@ -1,0 +1,632 @@
+{
+    "4": {
+        "id": 4,
+        "name": "Charmander",
+        "type": "fire",
+        "shiny": false
+    },
+    "5": {
+        "id": 5,
+        "name": "Charmeleon",
+        "type": "fire",
+        "shiny": false
+    },
+    "6": {
+        "id": 6,
+        "name": "Charizard",
+        "type": "fire",
+        "shiny": false
+    },
+    "7": {
+        "id": 7,
+        "name": "Squirtle",
+        "type": "water",
+        "shiny": false
+    },
+    "8": {
+        "id": 8,
+        "name": "Wartortle",
+        "type": "water",
+        "shiny": false
+    },
+    "9": {
+        "id": 9,
+        "name": "Blastoise",
+        "type": "water",
+        "shiny": false
+    },
+    "1": {
+        "id": 1,
+        "name": "Bulbasaur",
+        "type": "grass",
+        "shiny": false
+    },
+    "2": {
+        "id": 2,
+        "name": "Ivysaur",
+        "type": "grass",
+        "shiny": false
+    },
+    "3": {
+        "id": 3,
+        "name": "Venusaur",
+        "type": "grass",
+        "shiny": false
+    },
+    "255": {
+        "id": 255,
+        "name": "Torchic",
+        "type": "fire",
+        "shiny": false
+    },
+    "256": {
+        "id": 256,
+        "name": "Combusken",
+        "type": "fire",
+        "shiny": false
+    },
+    "257": {
+        "id": 257,
+        "name": "Blaziken",
+        "type": "fire",
+        "shiny": false
+    },
+    "258": {
+        "id": 258,
+        "name": "Mudkip",
+        "type": "water",
+        "shiny": false
+    },
+    "259": {
+        "id": 259,
+        "name": "Marshtomp",
+        "type": "water",
+        "shiny": false
+    },
+    "260": {
+        "id": 260,
+        "name": "Swampert",
+        "type": "water",
+        "shiny": false
+    },
+    "252": {
+        "id": 252,
+        "name": "Treecko",
+        "type": "grass",
+        "shiny": false
+    },
+    "253": {
+        "id": 253,
+        "name": "Grovyle",
+        "type": "grass",
+        "shiny": false
+    },
+    "254": {
+        "id": 254,
+        "name": "Sceptile",
+        "type": "grass",
+        "shiny": false
+    },
+    "653": {
+        "id": 653,
+        "name": "Fennekin",
+        "type": "fire",
+        "shiny": false
+    },
+    "654": {
+        "id": 654,
+        "name": "Braixen",
+        "type": "fire",
+        "shiny": false
+    },
+    "655": {
+        "id": 655,
+        "name": "Delphox",
+        "type": "fire",
+        "shiny": false
+    },
+    "650": {
+        "id": 650,
+        "name": "Chespin",
+        "type": "grass",
+        "shiny": false
+    },
+    "651": {
+        "id": 651,
+        "name": "Quilladin",
+        "type": "grass",
+        "shiny": false
+    },
+    "652": {
+        "id": 652,
+        "name": "Chesnaught",
+        "type": "grass",
+        "shiny": false
+    },
+    "656": {
+        "id": 656,
+        "name": "Froakie",
+        "type": "water",
+        "shiny": true
+    },
+    "657": {
+        "id": 657,
+        "name": "Frogadier",
+        "type": "water",
+        "shiny": true
+    },
+    "658": {
+        "id": 658,
+        "name": "Greninja",
+        "type": "water",
+        "shiny": true
+    },
+    "19": {
+        "id": 19,
+        "name": "Rattata"
+    },
+    "20": {
+        "id": 20,
+        "name": "Raticate"
+    },
+    "16": {
+        "id": 16,
+        "name": "Pidgey"
+    },
+    "17": {
+        "id": 17,
+        "name": "Pidgeotto"
+    },
+    "18": {
+        "id": 18,
+        "name": "Pidgeot"
+    },
+    "10": {
+        "id": 10,
+        "name": "Caterpie"
+    },
+    "11": {
+        "id": 11,
+        "name": "Metapod"
+    },
+    "12": {
+        "id": 12,
+        "name": "Butterfree"
+    },
+    "13": {
+        "id": 13,
+        "name": "Weedle"
+    },
+    "14": {
+        "id": 14,
+        "name": "Kakuna"
+    },
+    "15": {
+        "id": 15,
+        "name": "Beedrill"
+    },
+    "41": {
+        "id": 41,
+        "name": "Zubat"
+    },
+    "42": {
+        "id": 42,
+        "name": "Golbat"
+    },
+    "74": {
+        "id": 74,
+        "name": "Geodude"
+    },
+    "75": {
+        "id": 75,
+        "name": "Graveler"
+    },
+    "66": {
+        "id": 66,
+        "name": "Machop"
+    },
+    "67": {
+        "id": 67,
+        "name": "Machoke"
+    },
+    "63": {
+        "id": 63,
+        "name": "Abra"
+    },
+    "64": {
+        "id": 64,
+        "name": "Kadabra"
+    },
+    "129": {
+        "id": 129,
+        "name": "Magikarp"
+    },
+    "130": {
+        "id": 130,
+        "name": "Gyarados"
+    },
+    "147": {
+        "id": 147,
+        "name": "Dratini"
+    },
+    "148": {
+        "id": 148,
+        "name": "Dragonair"
+    },
+    "149": {
+        "id": 149,
+        "name": "Dragonite"
+    },
+    "21": {
+        "id": 21,
+        "name": "Spearow"
+    },
+    "22": {
+        "id": 22,
+        "name": "Fearow"
+    },
+    "23": {
+        "id": 23,
+        "name": "Ekans"
+    },
+    "24": {
+        "id": 24,
+        "name": "Arbok"
+    },
+    "27": {
+        "id": 27,
+        "name": "Sandshrew"
+    },
+    "28": {
+        "id": 28,
+        "name": "Sandslash"
+    },
+    "52": {
+        "id": 52,
+        "name": "Meowth"
+    },
+    "53": {
+        "id": 53,
+        "name": "Persian"
+    },
+    "43": {
+        "id": 43,
+        "name": "Oddish"
+    },
+    "44": {
+        "id": 44,
+        "name": "Gloom"
+    },
+    "46": {
+        "id": 46,
+        "name": "Paras"
+    },
+    "47": {
+        "id": 47,
+        "name": "Parasect"
+    },
+    "72": {
+        "id": 72,
+        "name": "Tentacool"
+    },
+    "73": {
+        "id": 73,
+        "name": "Tentacruel"
+    },
+    "81": {
+        "id": 81,
+        "name": "Magnemite"
+    },
+    "82": {
+        "id": 82,
+        "name": "Magneton"
+    },
+    "100": {
+        "id": 100,
+        "name": "Voltorb"
+    },
+    "101": {
+        "id": 101,
+        "name": "Electrode"
+    },
+    "109": {
+        "id": 109,
+        "name": "Koffing"
+    },
+    "110": {
+        "id": 110,
+        "name": "Weezing"
+    },
+    "88": {
+        "id": 88,
+        "name": "Grimer"
+    },
+    "89": {
+        "id": 89,
+        "name": "Muk"
+    },
+    "92": {
+        "id": 92,
+        "name": "Gastly"
+    },
+    "93": {
+        "id": 93,
+        "name": "Haunter"
+    },
+    "104": {
+        "id": 104,
+        "name": "Cubone"
+    },
+    "105": {
+        "id": 105,
+        "name": "Marowak"
+    },
+    "48": {
+        "id": 48,
+        "name": "Venonat"
+    },
+    "49": {
+        "id": 49,
+        "name": "Venomoth"
+    },
+    "86": {
+        "id": 86,
+        "name": "Seel"
+    },
+    "87": {
+        "id": 87,
+        "name": "Dewgong"
+    },
+    "54": {
+        "id": 54,
+        "name": "Psyduck"
+    },
+    "55": {
+        "id": 55,
+        "name": "Golduck"
+    },
+    "77": {
+        "id": 77,
+        "name": "Ponyta"
+    },
+    "78": {
+        "id": 78,
+        "name": "Rapidash"
+    },
+    "111": {
+        "id": 111,
+        "name": "Rhyhorn"
+    },
+    "112": {
+        "id": 112,
+        "name": "Rhydon"
+    },
+    "60": {
+        "id": 60,
+        "name": "Poliwag"
+    },
+    "61": {
+        "id": 61,
+        "name": "Poliwhirl"
+    },
+    "56": {
+        "id": 56,
+        "name": "Mankey"
+    },
+    "57": {
+        "id": 57,
+        "name": "Primeape"
+    },
+    "116": {
+        "id": 116,
+        "name": "Horsea"
+    },
+    "117": {
+        "id": 117,
+        "name": "Seadra"
+    },
+    "29": {
+        "id": 29,
+        "name": "Nidoran F"
+    },
+    "30": {
+        "id": 30,
+        "name": "Nidorina"
+    },
+    "32": {
+        "id": 32,
+        "name": "Nidoran M"
+    },
+    "33": {
+        "id": 33,
+        "name": "Nidorino"
+    },
+    "96": {
+        "id": 96,
+        "name": "Drowzee"
+    },
+    "97": {
+        "id": 97,
+        "name": "Hypno"
+    },
+    "84": {
+        "id": 84,
+        "name": "Doduo"
+    },
+    "85": {
+        "id": 85,
+        "name": "Dodrio"
+    },
+    "25": {
+        "id": 25,
+        "name": "Pikachu"
+    },
+    "26": {
+        "id": 26,
+        "name": "Raichu"
+    },
+    "35": {
+        "id": 35,
+        "name": "Clefairy"
+    },
+    "39": {
+        "id": 39,
+        "name": "Jigglypuff"
+    },
+    "58": {
+        "id": 58,
+        "name": "Growlithe"
+    },
+    "59": {
+        "id": 59,
+        "name": "Arcanine"
+    },
+    "37": {
+        "id": 37,
+        "name": "Vulpix"
+    },
+    "90": {
+        "id": 90,
+        "name": "Shellder"
+    },
+    "91": {
+        "id": 91,
+        "name": "Cloyster"
+    },
+    "95": {
+        "id": 95,
+        "name": "Onix"
+    },
+    "98": {
+        "id": 98,
+        "name": "Krabby"
+    },
+    "102": {
+        "id": 102,
+        "name": "Exeggcute"
+    },
+    "103": {
+        "id": 103,
+        "name": "Exeggutor"
+    },
+    "106": {
+        "id": 106,
+        "name": "Hitmonlee"
+    },
+    "107": {
+        "id": 107,
+        "name": "Hitmonchan"
+    },
+    "113": {
+        "id": 113,
+        "name": "Chansey"
+    },
+    "114": {
+        "id": 114,
+        "name": "Tangela"
+    },
+    "115": {
+        "id": 115,
+        "name": "Kangaskhan"
+    },
+    "120": {
+        "id": 120,
+        "name": "Staryu"
+    },
+    "121": {
+        "id": 121,
+        "name": "Starmie"
+    },
+    "122": {
+        "id": 122,
+        "name": "Mr. Mime"
+    },
+    "123": {
+        "id": 123,
+        "name": "Scyther"
+    },
+    "124": {
+        "id": 124,
+        "name": "Jynx"
+    },
+    "128": {
+        "id": 128,
+        "name": "Tauros"
+    },
+    "131": {
+        "id": 131,
+        "name": "Lapras"
+    },
+    "132": {
+        "id": 132,
+        "name": "Ditto"
+    },
+    "143": {
+        "id": 143,
+        "name": "Snorlax"
+    },
+    "144": {
+        "id": 144,
+        "name": "Articuno"
+    },
+    "146": {
+        "id": 146,
+        "name": "Moltres"
+    },
+    "150": {
+        "id": 150,
+        "name": "Mewtwo"
+    },
+    "65": {
+        "id": 65,
+        "name": "Alakazam"
+    },
+    "68": {
+        "id": 68,
+        "name": "Machamp"
+    },
+    "94": {
+        "id": 94,
+        "name": "Gengar"
+    },
+    "76": {
+        "id": 76,
+        "name": "Golem"
+    },
+    "31": {
+        "id": 31,
+        "name": "Nidoqueen"
+    },
+    "34": {
+        "id": 34,
+        "name": "Nidoking"
+    },
+    "45": {
+        "id": 45,
+        "name": "Vileplume"
+    },
+    "71": {
+        "id": 71,
+        "name": "Victreebel"
+    },
+    "51": {
+        "id": 51,
+        "name": "Dugtrio"
+    },
+    "80": {
+        "id": 80,
+        "name": "Slowbro"
+    },
+    "142": {
+        "id": 142,
+        "name": "Aerodactyl"
+    },
+    "202": {
+        "id": 202,
+        "name": "Wobbuffet"
+    },
+    "70": {
+        "id": 70,
+        "name": "Weepinbell"
+    }
+}

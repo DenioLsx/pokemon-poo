@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Qual elemento representa ações do objeto?",
+    "options": [
+      "Atributo isolado",
+      "Método",
+      "Pacote",
+      "Comentário"
+    ],
+    "correct": 1,
+    "sourcePage": 110,
+    "explanation": "Método"
+  },
+  {
+    "text": "Qual nome representa uma ação de Carro?",
+    "options": [
+      "acelerar()",
+      "int",
+      "Carro.java",
+      "private"
+    ],
+    "correct": 0,
+    "sourcePage": 110,
+    "explanation": "acelerar()"
+  },
+  {
+    "text": "Métodos podem receber o quê?",
+    "options": [
+      "Somente classes abstratas",
+      "Parâmetros",
+      "Nada",
+      "Somente interfaces"
+    ],
+    "correct": 1,
+    "sourcePage": 110,
+    "explanation": "Parâmetros"
+  },
+  {
+    "text": "Métodos podem produzir o quê?",
+    "options": [
+      "Apenas comentários",
+      "Somente arquivos",
+      "Somente pacotes",
+      "Valores de retorno"
+    ],
+    "correct": 3,
+    "sourcePage": 110,
+    "explanation": "Valores de retorno"
+  },
+  {
+    "text": "No exemplo this.nome = nome, qual expressão identifica o atributo?",
+    "options": [
+      "String",
+      "nome à direita",
+      "this.nome",
+      "public"
+    ],
+    "correct": 2,
+    "sourcePage": 122,
+    "explanation": "this.nome"
+  },
+  {
+    "text": "Qual palavra cria o objeto Scanner no exemplo?",
+    "options": [
+      "break",
+      "return",
+      "new",
+      "case"
+    ],
+    "correct": 2,
+    "sourcePage": 37,
+    "explanation": "new"
+  }
+]

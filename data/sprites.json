@@ -1,0 +1,722 @@
+{
+    "4": {
+        "dex": 4,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "5": {
+        "dex": 5,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "6": {
+        "dex": 6,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "7": {
+        "dex": 7,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "8": {
+        "dex": 8,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "9": {
+        "dex": 9,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "1": {
+        "dex": 1,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "2": {
+        "dex": 2,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "3": {
+        "dex": 3,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "255": {
+        "dex": 255,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "256": {
+        "dex": 256,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "257": {
+        "dex": 257,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "258": {
+        "dex": 258,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "259": {
+        "dex": 259,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "260": {
+        "dex": 260,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "252": {
+        "dex": 252,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "253": {
+        "dex": 253,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "254": {
+        "dex": 254,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "653": {
+        "dex": 653,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "654": {
+        "dex": 654,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "655": {
+        "dex": 655,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "650": {
+        "dex": 650,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "651": {
+        "dex": 651,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "652": {
+        "dex": 652,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "656": {
+        "dex": 656,
+        "variant": "shiny",
+        "form": "normal"
+    },
+    "657": {
+        "dex": 657,
+        "variant": "shiny",
+        "form": "normal"
+    },
+    "658": {
+        "dex": 658,
+        "variant": "shiny",
+        "form": "normal"
+    },
+    "19": {
+        "dex": 19,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "20": {
+        "dex": 20,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "16": {
+        "dex": 16,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "17": {
+        "dex": 17,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "18": {
+        "dex": 18,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "10": {
+        "dex": 10,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "11": {
+        "dex": 11,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "12": {
+        "dex": 12,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "13": {
+        "dex": 13,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "14": {
+        "dex": 14,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "15": {
+        "dex": 15,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "41": {
+        "dex": 41,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "42": {
+        "dex": 42,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "74": {
+        "dex": 74,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "75": {
+        "dex": 75,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "66": {
+        "dex": 66,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "67": {
+        "dex": 67,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "63": {
+        "dex": 63,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "64": {
+        "dex": 64,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "129": {
+        "dex": 129,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "130": {
+        "dex": 130,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "147": {
+        "dex": 147,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "148": {
+        "dex": 148,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "149": {
+        "dex": 149,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "21": {
+        "dex": 21,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "22": {
+        "dex": 22,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "23": {
+        "dex": 23,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "24": {
+        "dex": 24,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "27": {
+        "dex": 27,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "28": {
+        "dex": 28,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "52": {
+        "dex": 52,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "53": {
+        "dex": 53,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "43": {
+        "dex": 43,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "44": {
+        "dex": 44,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "46": {
+        "dex": 46,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "47": {
+        "dex": 47,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "72": {
+        "dex": 72,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "73": {
+        "dex": 73,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "81": {
+        "dex": 81,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "82": {
+        "dex": 82,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "100": {
+        "dex": 100,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "101": {
+        "dex": 101,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "109": {
+        "dex": 109,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "110": {
+        "dex": 110,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "88": {
+        "dex": 88,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "89": {
+        "dex": 89,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "92": {
+        "dex": 92,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "93": {
+        "dex": 93,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "104": {
+        "dex": 104,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "105": {
+        "dex": 105,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "48": {
+        "dex": 48,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "49": {
+        "dex": 49,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "86": {
+        "dex": 86,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "87": {
+        "dex": 87,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "54": {
+        "dex": 54,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "55": {
+        "dex": 55,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "77": {
+        "dex": 77,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "78": {
+        "dex": 78,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "111": {
+        "dex": 111,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "112": {
+        "dex": 112,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "60": {
+        "dex": 60,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "61": {
+        "dex": 61,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "56": {
+        "dex": 56,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "57": {
+        "dex": 57,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "116": {
+        "dex": 116,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "117": {
+        "dex": 117,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "29": {
+        "dex": 29,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "30": {
+        "dex": 30,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "32": {
+        "dex": 32,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "33": {
+        "dex": 33,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "96": {
+        "dex": 96,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "97": {
+        "dex": 97,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "84": {
+        "dex": 84,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "85": {
+        "dex": 85,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "25": {
+        "dex": 25,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "26": {
+        "dex": 26,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "35": {
+        "dex": 35,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "39": {
+        "dex": 39,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "58": {
+        "dex": 58,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "59": {
+        "dex": 59,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "37": {
+        "dex": 37,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "90": {
+        "dex": 90,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "91": {
+        "dex": 91,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "95": {
+        "dex": 95,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "98": {
+        "dex": 98,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "102": {
+        "dex": 102,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "103": {
+        "dex": 103,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "106": {
+        "dex": 106,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "107": {
+        "dex": 107,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "113": {
+        "dex": 113,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "114": {
+        "dex": 114,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "115": {
+        "dex": 115,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "120": {
+        "dex": 120,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "121": {
+        "dex": 121,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "122": {
+        "dex": 122,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "123": {
+        "dex": 123,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "124": {
+        "dex": 124,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "128": {
+        "dex": 128,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "131": {
+        "dex": 131,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "132": {
+        "dex": 132,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "143": {
+        "dex": 143,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "144": {
+        "dex": 144,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "146": {
+        "dex": 146,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "150": {
+        "dex": 150,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "65": {
+        "dex": 65,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "68": {
+        "dex": 68,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "94": {
+        "dex": 94,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "76": {
+        "dex": 76,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "31": {
+        "dex": 31,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "34": {
+        "dex": 34,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "45": {
+        "dex": 45,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "71": {
+        "dex": 71,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "51": {
+        "dex": 51,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "80": {
+        "dex": 80,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "142": {
+        "dex": 142,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "202": {
+        "dex": 202,
+        "variant": "normal",
+        "form": "normal"
+    },
+    "70": {
+        "dex": 70,
+        "variant": "normal",
+        "form": "normal"
+    }
+}

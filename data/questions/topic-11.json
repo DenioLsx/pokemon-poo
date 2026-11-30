@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Qual expressão caracteriza herança?",
+    "options": [
+      "Tem um",
+      "Executa um",
+      "Importa um",
+      "É um"
+    ],
+    "correct": 3,
+    "sourcePage": 173,
+    "explanation": "É um"
+  },
+  {
+    "text": "Qual expressão caracteriza composição?",
+    "options": [
+      "Compila algo",
+      "Sobrescreve sempre",
+      "Possui algo",
+      "É um tipo de algo"
+    ],
+    "correct": 2,
+    "sourcePage": 173,
+    "explanation": "Possui algo"
+  },
+  {
+    "text": "Qual anotação valida a sobrescrita?",
+    "options": [
+      "@Static",
+      "@Scanner",
+      "@Override",
+      "@New"
+    ],
+    "correct": 2,
+    "sourcePage": 180,
+    "explanation": "@Override"
+  },
+  {
+    "text": "O que deve permanecer igual na sobrescrita descrita?",
+    "options": [
+      "Assinatura",
+      "Cor do editor",
+      "Nome da classe",
+      "Corpo do método"
+    ],
+    "correct": 0,
+    "sourcePage": 180,
+    "explanation": "Assinatura"
+  },
+  {
+    "text": "Qual problema motiva a herança no exemplo dos funcionários?",
+    "options": [
+      "Excesso de interfaces",
+      "Código repetido",
+      "Ausência de métodos",
+      "Falta de compilador"
+    ],
+    "correct": 1,
+    "sourcePage": 170,
+    "explanation": "Código repetido"
+  },
+  {
+    "text": "O que pode mudar na sobrescrita?",
+    "options": [
+      "Linguagem",
+      "Nome e parâmetros obrigatoriamente",
+      "Comportamento",
+      "Pacote obrigatoriamente"
+    ],
+    "correct": 2,
+    "sourcePage": 180,
+    "explanation": "Comportamento"
+  }
+]

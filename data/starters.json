@@ -1,0 +1,65 @@
+[
+    {
+        "id": 4,
+        "region": "kanto",
+        "type": "fire",
+        "shiny": false,
+        "starterMove": "scratch"
+    },
+    {
+        "id": 7,
+        "region": "kanto",
+        "type": "water",
+        "shiny": false,
+        "starterMove": "tackle"
+    },
+    {
+        "id": 1,
+        "region": "kanto",
+        "type": "grass",
+        "shiny": false,
+        "starterMove": "tackle"
+    },
+    {
+        "id": 255,
+        "region": "hoenn",
+        "type": "fire",
+        "shiny": false,
+        "starterMove": "scratch"
+    },
+    {
+        "id": 258,
+        "region": "hoenn",
+        "type": "water",
+        "shiny": false,
+        "starterMove": "tackle"
+    },
+    {
+        "id": 252,
+        "region": "hoenn",
+        "type": "grass",
+        "shiny": false,
+        "starterMove": "pound"
+    },
+    {
+        "id": 653,
+        "region": "kalos",
+        "type": "fire",
+        "shiny": false,
+        "starterMove": "scratch"
+    },
+    {
+        "id": 650,
+        "region": "kalos",
+        "type": "grass",
+        "shiny": false,
+        "starterMove": "tackle"
+    },
+    {
+        "id": 656,
+        "region": "kalos",
+        "type": "water",
+        "shiny": true,
+        "starterMove": "pound"
+    }
+]

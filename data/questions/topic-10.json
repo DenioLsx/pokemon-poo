@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Qual vínculo caracteriza associação?",
+    "options": [
+      "Sobrecarga",
+      "Conhecimento",
+      "Todo-parte fraco",
+      "Todo-parte forte"
+    ],
+    "correct": 1,
+    "sourcePage": 142,
+    "explanation": "Conhecimento"
+  },
+  {
+    "text": "Qual vínculo caracteriza agregação?",
+    "options": [
+      "Todo-parte fraco",
+      "Sobrescrita",
+      "Todo-parte forte",
+      "Herança"
+    ],
+    "correct": 0,
+    "sourcePage": 142,
+    "explanation": "Todo-parte fraco"
+  },
+  {
+    "text": "Qual vínculo caracteriza composição?",
+    "options": [
+      "Todo-parte forte",
+      "Conhecimento",
+      "Todo-parte fraco",
+      "Sobrecarga"
+    ],
+    "correct": 0,
+    "sourcePage": 142,
+    "explanation": "Todo-parte forte"
+  },
+  {
+    "text": "Em qual relação as partes sobrevivem independentemente do todo, segundo a tabela?",
+    "options": [
+      "Composição",
+      "Sobrescrita",
+      "Sobrecarga",
+      "Agregação"
+    ],
+    "correct": 3,
+    "sourcePage": 142,
+    "explanation": "Agregação"
+  },
+  {
+    "text": "Qual relação usa linha simples?",
+    "options": [
+      "Composição",
+      "Sobrecarga",
+      "Agregação",
+      "Associação"
+    ],
+    "correct": 3,
+    "sourcePage": 142,
+    "explanation": "Associação"
+  },
+  {
+    "text": "Qual exemplo de agregação aparece no material?",
+    "options": [
+      "Método e parâmetro",
+      "Equipe e Desenvolvedor",
+      "Compilador e bytecode",
+      "Professor e Disciplina"
+    ],
+    "correct": 1,
+    "sourcePage": 138,
+    "explanation": "Equipe e Desenvolvedor"
+  }
+]

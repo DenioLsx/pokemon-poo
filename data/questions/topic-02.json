@@ -1,0 +1,74 @@
+[
+  {
+    "text": "O que é uma variável?",
+    "options": [
+      "Um compilador",
+      "Um método sem retorno",
+      "Espaço nomeado na memória",
+      "Uma classe abstrata"
+    ],
+    "correct": 2,
+    "sourcePage": 18,
+    "explanation": "Espaço nomeado na memória"
+  },
+  {
+    "text": "Quando o tipo de uma variável Java é definido?",
+    "options": [
+      "A cada leitura",
+      "Nunca",
+      "Na declaração",
+      "Somente no fim do programa"
+    ],
+    "correct": 2,
+    "sourcePage": 18,
+    "explanation": "Na declaração"
+  },
+  {
+    "text": "Qual linguagem é citada como exemplo de tipagem dinâmica?",
+    "options": [
+      "Python",
+      "Bytecode",
+      "Java",
+      "UML"
+    ],
+    "correct": 0,
+    "sourcePage": 18,
+    "explanation": "Python"
+  },
+  {
+    "text": "O tipo declarado de uma variável Java muda durante a execução?",
+    "options": [
+      "Só em laços",
+      "Só em métodos",
+      "Não",
+      "Sim, sempre"
+    ],
+    "correct": 2,
+    "sourcePage": 18,
+    "explanation": "Não"
+  },
+  {
+    "text": "Qual expressão imprime a mensagem do exemplo?",
+    "options": [
+      "javac",
+      "Scanner.nextInt",
+      "System.in",
+      "System.out.println"
+    ],
+    "correct": 3,
+    "sourcePage": 15,
+    "explanation": "System.out.println"
+  },
+  {
+    "text": "Qual método aparece como entrada do programa?",
+    "options": [
+      "runJava",
+      "init",
+      "start",
+      "main"
+    ],
+    "correct": 3,
+    "sourcePage": 15,
+    "explanation": "main"
+  }
+]

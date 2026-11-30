@@ -1,0 +1,271 @@
+[
+    {
+        "id": 1,
+        "topic": "Fundamentos de Java",
+        "questions": "topic-01.json",
+        "stages": [
+            {
+                "type": "wild",
+                "route": "r01"
+            },
+            {
+                "type": "wild",
+                "route": "viridian"
+            },
+            {
+                "type": "gym",
+                "trainer": "brock"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "topic": "Variáveis e tipos de dados",
+        "questions": "topic-02.json",
+        "stages": [
+            {
+                "type": "wild",
+                "route": "r03"
+            },
+            {
+                "type": "wild",
+                "route": "moon"
+            },
+            {
+                "type": "gym",
+                "trainer": "misty"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "topic": "Operadores",
+        "questions": "topic-03.json",
+        "stages": [
+            {
+                "type": "wild",
+                "route": "r05"
+            },
+            {
+                "type": "wild",
+                "route": "anne"
+            },
+            {
+                "type": "gym",
+                "trainer": "surge"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "topic": "Condicionais e repetições",
+        "questions": "topic-04.json",
+        "stages": [
+            {
+                "type": "wild",
+                "route": "r09"
+            },
+            {
+                "type": "wild",
+                "route": "rock"
+            },
+            {
+                "type": "trainer",
+                "trainer": "rock-boss"
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "topic": "Métodos, escopo e entrada/saída",
+        "questions": "topic-05.json",
+        "stages": [
+            {
+                "type": "wild",
+                "route": "r07"
+            },
+            {
+                "type": "gym",
+                "trainer": "erika"
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "topic": "Introdução à POO e abstração",
+        "questions": "topic-06.json",
+        "stages": [
+            {
+                "type": "wild",
+                "route": "tower"
+            },
+            {
+                "type": "wild",
+                "route": "rocket"
+            },
+            {
+                "type": "trainer",
+                "trainer": "rocket-giovanni"
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "topic": "Classes, objetos e construtores",
+        "questions": "topic-07.json",
+        "stages": [
+            {
+                "type": "wild",
+                "route": "r12"
+            },
+            {
+                "type": "wild",
+                "route": "safari"
+            },
+            {
+                "type": "gym",
+                "trainer": "koga"
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "topic": "Encapsulamento",
+        "questions": "topic-08.json",
+        "stages": [
+            {
+                "type": "wild",
+                "route": "silph"
+            },
+            {
+                "type": "trainer",
+                "trainer": "silph-giovanni"
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "topic": "UML e diagramas",
+        "questions": "topic-09.json",
+        "stages": [
+            {
+                "type": "wild",
+                "route": "dojo"
+            },
+            {
+                "type": "gym",
+                "trainer": "sabrina"
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "topic": "Relacionamentos entre classes",
+        "questions": "topic-10.json",
+        "stages": [
+            {
+                "type": "wild",
+                "route": "sea"
+            },
+            {
+                "type": "wild",
+                "route": "seafoam"
+            },
+            {
+                "type": "trainer",
+                "trainer": "articuno"
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "topic": "Herança",
+        "questions": "topic-11.json",
+        "stages": [
+            {
+                "type": "wild",
+                "route": "mansion"
+            },
+            {
+                "type": "gym",
+                "trainer": "blaine"
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "topic": "Interfaces e classes abstratas",
+        "questions": "topic-12.json",
+        "stages": [
+            {
+                "type": "wild",
+                "route": "r21"
+            },
+            {
+                "type": "gym",
+                "trainer": "giovanni"
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "topic": "Polimorfismo e SOLID",
+        "questions": "topic-13.json",
+        "stages": [
+            {
+                "type": "wild",
+                "route": "r23"
+            },
+            {
+                "type": "wild",
+                "route": "victory"
+            },
+            {
+                "type": "trainer",
+                "trainer": "moltres"
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "topic": "Static, constantes e Singleton",
+        "questions": "topic-14.json",
+        "stages": [
+            {
+                "type": "trainer",
+                "trainer": "lorelei"
+            },
+            {
+                "type": "trainer",
+                "trainer": "bruno"
+            },
+            {
+                "type": "trainer",
+                "trainer": "agatha"
+            },
+            {
+                "type": "trainer",
+                "trainer": "lance"
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "topic": "Tratamento de exceções",
+        "questions": "topic-15.json",
+        "stages": [
+            {
+                "type": "trainer",
+                "trainer": "champion"
+            },
+            {
+                "type": "wild",
+                "route": "cerulean"
+            },
+            {
+                "type": "trainer",
+                "trainer": "mewtwo"
+            }
+        ]
+    }
+]

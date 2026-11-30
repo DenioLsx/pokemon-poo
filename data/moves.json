@@ -1,0 +1,746 @@
+{
+    "scratch": {
+        "id": "scratch",
+        "name": "Scratch",
+        "type": "normal",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "scratch"
+    },
+    "ember": {
+        "id": "ember",
+        "name": "Ember",
+        "type": "fire",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "ember"
+    },
+    "metal-claw": {
+        "id": "metal-claw",
+        "name": "Metal Claw",
+        "type": "steel",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "metal-claw"
+    },
+    "dragon-breath": {
+        "id": "dragon-breath",
+        "name": "Dragon Breath",
+        "type": "dragon",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "dragon-breath"
+    },
+    "fire-fang": {
+        "id": "fire-fang",
+        "name": "Fire Fang",
+        "type": "fire",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "fire-fang"
+    },
+    "flame-burst": {
+        "id": "flame-burst",
+        "name": "Flame Burst",
+        "type": "fire",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "flame-burst"
+    },
+    "flamethrower": {
+        "id": "flamethrower",
+        "name": "Flamethrower",
+        "type": "fire",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "flamethrower"
+    },
+    "wing-attack": {
+        "id": "wing-attack",
+        "name": "Wing Attack",
+        "type": "flying",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "wing-attack"
+    },
+    "fire-spin": {
+        "id": "fire-spin",
+        "name": "Fire Spin",
+        "type": "fire",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "fire-spin"
+    },
+    "air-slash": {
+        "id": "air-slash",
+        "name": "Air Slash",
+        "type": "flying",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "air-slash"
+    },
+    "dragon-claw": {
+        "id": "dragon-claw",
+        "name": "Dragon Claw",
+        "type": "dragon",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "dragon-claw"
+    },
+    "heat-wave": {
+        "id": "heat-wave",
+        "name": "Heat Wave",
+        "type": "fire",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "heat-wave"
+    },
+    "fire-blast": {
+        "id": "fire-blast",
+        "name": "Fire Blast",
+        "type": "fire",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "fire-blast"
+    },
+    "flare-blitz": {
+        "id": "flare-blitz",
+        "name": "Flare Blitz",
+        "type": "fire",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "flare-blitz"
+    },
+    "blast-burn": {
+        "id": "blast-burn",
+        "name": "Blast Burn",
+        "type": "fire",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "blast-burn"
+    },
+    "tackle": {
+        "id": "tackle",
+        "name": "Tackle",
+        "type": "normal",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "tackle"
+    },
+    "bubble": {
+        "id": "bubble",
+        "name": "Bubble",
+        "type": "water",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "bubble"
+    },
+    "water-gun": {
+        "id": "water-gun",
+        "name": "Water Gun",
+        "type": "water",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "water-gun"
+    },
+    "bite": {
+        "id": "bite",
+        "name": "Bite",
+        "type": "dark",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "bite"
+    },
+    "water-pulse": {
+        "id": "water-pulse",
+        "name": "Water Pulse",
+        "type": "water",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "water-pulse"
+    },
+    "aqua-tail": {
+        "id": "aqua-tail",
+        "name": "Aqua Tail",
+        "type": "water",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "aqua-tail"
+    },
+    "ice-beam": {
+        "id": "ice-beam",
+        "name": "Ice Beam",
+        "type": "ice",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "ice-beam"
+    },
+    "flash-cannon": {
+        "id": "flash-cannon",
+        "name": "Flash Cannon",
+        "type": "steel",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "flash-cannon"
+    },
+    "surf": {
+        "id": "surf",
+        "name": "Surf",
+        "type": "water",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "surf"
+    },
+    "crunch": {
+        "id": "crunch",
+        "name": "Crunch",
+        "type": "dark",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "crunch"
+    },
+    "liquidation": {
+        "id": "liquidation",
+        "name": "Liquidation",
+        "type": "water",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "liquidation"
+    },
+    "hydro-pump": {
+        "id": "hydro-pump",
+        "name": "Hydro Pump",
+        "type": "water",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "hydro-pump"
+    },
+    "blizzard": {
+        "id": "blizzard",
+        "name": "Blizzard",
+        "type": "ice",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "blizzard"
+    },
+    "skull-bash": {
+        "id": "skull-bash",
+        "name": "Skull Bash",
+        "type": "normal",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "skull-bash"
+    },
+    "hydro-cannon": {
+        "id": "hydro-cannon",
+        "name": "Hydro Cannon",
+        "type": "water",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "hydro-cannon"
+    },
+    "vine-whip": {
+        "id": "vine-whip",
+        "name": "Vine Whip",
+        "type": "grass",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "vine-whip"
+    },
+    "razor-leaf": {
+        "id": "razor-leaf",
+        "name": "Razor Leaf",
+        "type": "grass",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "razor-leaf"
+    },
+    "seed-bomb": {
+        "id": "seed-bomb",
+        "name": "Seed Bomb",
+        "type": "grass",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "seed-bomb"
+    },
+    "magical-leaf": {
+        "id": "magical-leaf",
+        "name": "Magical Leaf",
+        "type": "grass",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "magical-leaf"
+    },
+    "venoshock": {
+        "id": "venoshock",
+        "name": "Venoshock",
+        "type": "poison",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "venoshock"
+    },
+    "giga-drain": {
+        "id": "giga-drain",
+        "name": "Giga Drain",
+        "type": "grass",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "giga-drain"
+    },
+    "petal-blizzard": {
+        "id": "petal-blizzard",
+        "name": "Petal Blizzard",
+        "type": "grass",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "petal-blizzard"
+    },
+    "sludge-bomb": {
+        "id": "sludge-bomb",
+        "name": "Sludge Bomb",
+        "type": "poison",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "sludge-bomb"
+    },
+    "energy-ball": {
+        "id": "energy-ball",
+        "name": "Energy Ball",
+        "type": "grass",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "energy-ball"
+    },
+    "power-whip": {
+        "id": "power-whip",
+        "name": "Power Whip",
+        "type": "grass",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "power-whip"
+    },
+    "earthquake": {
+        "id": "earthquake",
+        "name": "Earthquake",
+        "type": "ground",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "earthquake"
+    },
+    "petal-dance": {
+        "id": "petal-dance",
+        "name": "Petal Dance",
+        "type": "grass",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "petal-dance"
+    },
+    "solar-beam": {
+        "id": "solar-beam",
+        "name": "Solar Beam",
+        "type": "grass",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "solar-beam"
+    },
+    "frenzy-plant": {
+        "id": "frenzy-plant",
+        "name": "Frenzy Plant",
+        "type": "grass",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "frenzy-plant"
+    },
+    "peck": {
+        "id": "peck",
+        "name": "Peck",
+        "type": "flying",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "peck"
+    },
+    "flame-charge": {
+        "id": "flame-charge",
+        "name": "Flame Charge",
+        "type": "fire",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "flame-charge"
+    },
+    "double-kick": {
+        "id": "double-kick",
+        "name": "Double Kick",
+        "type": "fighting",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "double-kick"
+    },
+    "fire-punch": {
+        "id": "fire-punch",
+        "name": "Fire Punch",
+        "type": "fire",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "fire-punch"
+    },
+    "slash": {
+        "id": "slash",
+        "name": "Slash",
+        "type": "normal",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "slash"
+    },
+    "blaze-kick": {
+        "id": "blaze-kick",
+        "name": "Blaze Kick",
+        "type": "fire",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "blaze-kick"
+    },
+    "sky-uppercut": {
+        "id": "sky-uppercut",
+        "name": "Sky Uppercut",
+        "type": "fighting",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "sky-uppercut"
+    },
+    "brave-bird": {
+        "id": "brave-bird",
+        "name": "Brave Bird",
+        "type": "flying",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "brave-bird"
+    },
+    "high-jump-kick": {
+        "id": "high-jump-kick",
+        "name": "High Jump Kick",
+        "type": "fighting",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "high-jump-kick"
+    },
+    "mud-slap": {
+        "id": "mud-slap",
+        "name": "Mud-Slap",
+        "type": "ground",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "mud-slap"
+    },
+    "mud-shot": {
+        "id": "mud-shot",
+        "name": "Mud Shot",
+        "type": "ground",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "mud-shot"
+    },
+    "rock-slide": {
+        "id": "rock-slide",
+        "name": "Rock Slide",
+        "type": "rock",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "rock-slide"
+    },
+    "muddy-water": {
+        "id": "muddy-water",
+        "name": "Muddy Water",
+        "type": "water",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "muddy-water"
+    },
+    "ice-punch": {
+        "id": "ice-punch",
+        "name": "Ice Punch",
+        "type": "ice",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "ice-punch"
+    },
+    "earth-power": {
+        "id": "earth-power",
+        "name": "Earth Power",
+        "type": "ground",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "earth-power"
+    },
+    "hammer-arm": {
+        "id": "hammer-arm",
+        "name": "Hammer Arm",
+        "type": "fighting",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "hammer-arm"
+    },
+    "pound": {
+        "id": "pound",
+        "name": "Pound",
+        "type": "normal",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "pound"
+    },
+    "absorb": {
+        "id": "absorb",
+        "name": "Absorb",
+        "type": "grass",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "absorb"
+    },
+    "quick-attack": {
+        "id": "quick-attack",
+        "name": "Quick Attack",
+        "type": "normal",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "quick-attack"
+    },
+    "mega-drain": {
+        "id": "mega-drain",
+        "name": "Mega Drain",
+        "type": "grass",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "mega-drain"
+    },
+    "leaf-blade": {
+        "id": "leaf-blade",
+        "name": "Leaf Blade",
+        "type": "grass",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "leaf-blade"
+    },
+    "fury-cutter": {
+        "id": "fury-cutter",
+        "name": "Fury Cutter",
+        "type": "bug",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "fury-cutter"
+    },
+    "x-scissor": {
+        "id": "x-scissor",
+        "name": "X-Scissor",
+        "type": "bug",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "x-scissor"
+    },
+    "dual-chop": {
+        "id": "dual-chop",
+        "name": "Dual Chop",
+        "type": "dragon",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "dual-chop"
+    },
+    "dragon-pulse": {
+        "id": "dragon-pulse",
+        "name": "Dragon Pulse",
+        "type": "dragon",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "dragon-pulse"
+    },
+    "leaf-storm": {
+        "id": "leaf-storm",
+        "name": "Leaf Storm",
+        "type": "grass",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "leaf-storm"
+    },
+    "focus-blast": {
+        "id": "focus-blast",
+        "name": "Focus Blast",
+        "type": "fighting",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "focus-blast"
+    },
+    "psybeam": {
+        "id": "psybeam",
+        "name": "Psybeam",
+        "type": "psychic",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "psybeam"
+    },
+    "psyshock": {
+        "id": "psyshock",
+        "name": "Psyshock",
+        "type": "psychic",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "psyshock"
+    },
+    "mystical-fire": {
+        "id": "mystical-fire",
+        "name": "Mystical Fire",
+        "type": "fire",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "mystical-fire"
+    },
+    "psychic": {
+        "id": "psychic",
+        "name": "Psychic",
+        "type": "psychic",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "psychic"
+    },
+    "shadow-ball": {
+        "id": "shadow-ball",
+        "name": "Shadow Ball",
+        "type": "ghost",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "shadow-ball"
+    },
+    "dazzling-gleam": {
+        "id": "dazzling-gleam",
+        "name": "Dazzling Gleam",
+        "type": "fairy",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "dazzling-gleam"
+    },
+    "future-sight": {
+        "id": "future-sight",
+        "name": "Future Sight",
+        "type": "psychic",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "future-sight"
+    },
+    "rollout": {
+        "id": "rollout",
+        "name": "Rollout",
+        "type": "rock",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "rollout"
+    },
+    "pin-missile": {
+        "id": "pin-missile",
+        "name": "Pin Missile",
+        "type": "bug",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "pin-missile"
+    },
+    "needle-arm": {
+        "id": "needle-arm",
+        "name": "Needle Arm",
+        "type": "grass",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "needle-arm"
+    },
+    "drain-punch": {
+        "id": "drain-punch",
+        "name": "Drain Punch",
+        "type": "fighting",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "drain-punch"
+    },
+    "body-slam": {
+        "id": "body-slam",
+        "name": "Body Slam",
+        "type": "normal",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "body-slam"
+    },
+    "brick-break": {
+        "id": "brick-break",
+        "name": "Brick Break",
+        "type": "fighting",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "brick-break"
+    },
+    "wood-hammer": {
+        "id": "wood-hammer",
+        "name": "Wood Hammer",
+        "type": "grass",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "wood-hammer"
+    },
+    "superpower": {
+        "id": "superpower",
+        "name": "Superpower",
+        "type": "fighting",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "superpower"
+    },
+    "lick": {
+        "id": "lick",
+        "name": "Lick",
+        "type": "ghost",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "lick"
+    },
+    "thief": {
+        "id": "thief",
+        "name": "Thief",
+        "type": "dark",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "thief"
+    },
+    "aerial-ace": {
+        "id": "aerial-ace",
+        "name": "Aerial Ace",
+        "type": "flying",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "aerial-ace"
+    },
+    "night-slash": {
+        "id": "night-slash",
+        "name": "Night Slash",
+        "type": "dark",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "night-slash"
+    },
+    "dark-pulse": {
+        "id": "dark-pulse",
+        "name": "Dark Pulse",
+        "type": "dark",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "dark-pulse"
+    },
+    "extrasensory": {
+        "id": "extrasensory",
+        "name": "Extrasensory",
+        "type": "psychic",
+        "damageMultiplier": 1,
+        "visualHits": 1,
+        "effect": "extrasensory"
+    },
+    "water-shuriken": {
+        "id": "water-shuriken",
+        "name": "Water Shuriken",
+        "type": "water",
+        "damageMultiplier": 1,
+        "visualHits": 3,
+        "effect": "water-shuriken"
+    }
+}

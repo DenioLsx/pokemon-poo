@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Qual vantagem dos métodos é destacada?",
+    "options": [
+      "Impedir parâmetros",
+      "Reutilizar trechos de código",
+      "Eliminar todos os tipos",
+      "Duplicar código"
+    ],
+    "correct": 1,
+    "sourcePage": 32,
+    "explanation": "Reutilizar trechos de código"
+  },
+  {
+    "text": "Como são passados parâmetros primitivos?",
+    "options": [
+      "Por herança",
+      "Por interface",
+      "Por valor",
+      "Por composição"
+    ],
+    "correct": 2,
+    "sourcePage": 34,
+    "explanation": "Por valor"
+  },
+  {
+    "text": "Qual método lê uma linha de texto com Scanner?",
+    "options": [
+      "close()",
+      "println()",
+      "nextInt()",
+      "nextLine()"
+    ],
+    "correct": 3,
+    "sourcePage": 37,
+    "explanation": "nextLine()"
+  },
+  {
+    "text": "Qual método lê um inteiro com Scanner?",
+    "options": [
+      "nextLine()",
+      "close()",
+      "nextInt()",
+      "println()"
+    ],
+    "correct": 2,
+    "sourcePage": 37,
+    "explanation": "nextInt()"
+  },
+  {
+    "text": "Qual chamada encerra o Scanner do exemplo?",
+    "options": [
+      "sc.end()",
+      "sc.stop()",
+      "sc.close()",
+      "sc.exit()"
+    ],
+    "correct": 2,
+    "sourcePage": 37,
+    "explanation": "sc.close()"
+  },
+  {
+    "text": "Alterar uma cópia de parâmetro primitivo altera a variável externa?",
+    "options": [
+      "Não",
+      "Sempre",
+      "Somente se int",
+      "Somente se public"
+    ],
+    "correct": 0,
+    "sourcePage": 34,
+    "explanation": "Não"
+  }
+]

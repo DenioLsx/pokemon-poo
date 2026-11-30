@@ -1,0 +1,185 @@
+{
+    "brock": {
+        "name": "Brock",
+        "team": [
+            74,
+            95
+        ],
+        "badge": "boulder"
+    },
+    "misty": {
+        "name": "Misty",
+        "team": [
+            120,
+            121
+        ],
+        "badge": "cascade"
+    },
+    "surge": {
+        "name": "Lt. Surge",
+        "team": [
+            100,
+            25,
+            26
+        ],
+        "badge": "thunder"
+    },
+    "rock-boss": {
+        "name": "Chefe da caverna",
+        "team": [
+            75
+        ],
+        "badge": null
+    },
+    "erika": {
+        "name": "Erika",
+        "team": [
+            71,
+            114,
+            45
+        ],
+        "badge": "rainbow"
+    },
+    "rocket-giovanni": {
+        "name": "Giovanni",
+        "team": [
+            95,
+            111,
+            115
+        ],
+        "badge": null
+    },
+    "koga": {
+        "name": "Koga",
+        "team": [
+            109,
+            89,
+            109,
+            110
+        ],
+        "badge": "soul"
+    },
+    "silph-giovanni": {
+        "name": "Giovanni",
+        "team": [
+            33,
+            115,
+            111,
+            31
+        ],
+        "badge": null
+    },
+    "sabrina": {
+        "name": "Sabrina",
+        "team": [
+            64,
+            122,
+            49,
+            65
+        ],
+        "badge": "marsh"
+    },
+    "articuno": {
+        "name": "Articuno",
+        "team": [
+            144
+        ],
+        "badge": null
+    },
+    "blaine": {
+        "name": "Blaine",
+        "team": [
+            58,
+            77,
+            78,
+            59
+        ],
+        "badge": "volcano"
+    },
+    "giovanni": {
+        "name": "Giovanni",
+        "team": [
+            111,
+            51,
+            31,
+            34,
+            111
+        ],
+        "badge": "earth"
+    },
+    "moltres": {
+        "name": "Moltres",
+        "team": [
+            146
+        ],
+        "badge": null
+    },
+    "lorelei": {
+        "name": "Lorelei",
+        "team": [
+            87,
+            91,
+            80,
+            124,
+            131
+        ],
+        "badge": null,
+        "rank": "elite"
+    },
+    "bruno": {
+        "name": "Bruno",
+        "team": [
+            95,
+            107,
+            106,
+            95,
+            68
+        ],
+        "badge": null,
+        "rank": "elite"
+    },
+    "agatha": {
+        "name": "Agatha",
+        "team": [
+            94,
+            42,
+            93,
+            24,
+            94
+        ],
+        "badge": null,
+        "rank": "elite"
+    },
+    "lance": {
+        "name": "Lance",
+        "team": [
+            130,
+            148,
+            148,
+            142,
+            149
+        ],
+        "badge": null,
+        "rank": "elite"
+    },
+    "champion": {
+        "name": "Campeão",
+        "team": [
+            18,
+            65,
+            112,
+            103,
+            130,
+            59
+        ],
+        "badge": null,
+        "rank": "champion"
+    },
+    "mewtwo": {
+        "name": "Mewtwo",
+        "team": [
+            150
+        ],
+        "badge": null
+    }
+}

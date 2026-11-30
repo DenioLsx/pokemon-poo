@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Qual problema do paradigma procedural é destacado em projetos grandes?",
+    "options": [
+      "Impossibilidade de variáveis",
+      "Manutenção complicada",
+      "Ausência de código",
+      "Ausência de funções"
+    ],
+    "correct": 1,
+    "sourcePage": 85,
+    "explanation": "Manutenção complicada"
+  },
+  {
+    "text": "Qual pilar permite comportamentos distintos para a mesma mensagem?",
+    "options": [
+      "Polimorfismo",
+      "Repetição",
+      "Instalação",
+      "Compilação"
+    ],
+    "correct": 0,
+    "sourcePage": 105,
+    "explanation": "Polimorfismo"
+  },
+  {
+    "text": "Qual palavra está associada à visibilidade?",
+    "options": [
+      "private",
+      "while",
+      "switch",
+      "Scanner"
+    ],
+    "correct": 0,
+    "sourcePage": 100,
+    "explanation": "private"
+  },
+  {
+    "text": "O que representa o comportamento de uma entidade?",
+    "options": [
+      "Somente atributos",
+      "Comentários",
+      "Métodos",
+      "Pacotes"
+    ],
+    "correct": 2,
+    "sourcePage": 110,
+    "explanation": "Métodos"
+  },
+  {
+    "text": "Qual risco surge com funções interdependentes?",
+    "options": [
+      "Eliminação de erros",
+      "Independência total",
+      "Dificuldade de manutenção",
+      "Ausência de alterações"
+    ],
+    "correct": 2,
+    "sourcePage": 85,
+    "explanation": "Dificuldade de manutenção"
+  },
+  {
+    "text": "Qual mecanismo é exemplo de polimorfismo dinâmico?",
+    "options": [
+      "Sobrecarga",
+      "Instalação",
+      "Importação",
+      "Sobrescrita"
+    ],
+    "correct": 3,
+    "sourcePage": 105,
+    "explanation": "Sobrescrita"
+  }
+]

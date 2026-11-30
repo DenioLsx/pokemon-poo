@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Uma classe abstrata pode ser instanciada diretamente?",
+    "options": [
+      "Sim, sempre",
+      "Só com static",
+      "Não",
+      "Só com final"
+    ],
+    "correct": 2,
+    "sourcePage": 210,
+    "explanation": "Não"
+  },
+  {
+    "text": "Uma interface pode ser instanciada diretamente?",
+    "options": [
+      "Só com final",
+      "Sim, sempre",
+      "Só com private",
+      "Não"
+    ],
+    "correct": 3,
+    "sourcePage": 210,
+    "explanation": "Não"
+  },
+  {
+    "text": "Qual opção permite várias interfaces?",
+    "options": [
+      "Implementação de contratos",
+      "Composição obrigatória",
+      "Herança de várias classes-base",
+      "Instanciação direta"
+    ],
+    "correct": 0,
+    "sourcePage": 210,
+    "explanation": "Implementação de contratos"
+  },
+  {
+    "text": "Qual opção é indicada para base com código comum?",
+    "options": [
+      "Interface sem estado",
+      "Classe abstrata",
+      "Scanner",
+      "Bytecode"
+    ],
+    "correct": 1,
+    "sourcePage": 210,
+    "explanation": "Classe abstrata"
+  },
+  {
+    "text": "Qual opção representa contrato sem estado compartilhado?",
+    "options": [
+      "Variável local",
+      "Classe concreta obrigatória",
+      "Laço",
+      "Interface"
+    ],
+    "correct": 3,
+    "sourcePage": 210,
+    "explanation": "Interface"
+  },
+  {
+    "text": "Qual opção pode ter atributos de instância segundo a tabela?",
+    "options": [
+      "Interface",
+      "Método static isolado",
+      "Classe abstrata",
+      "Pacote"
+    ],
+    "correct": 2,
+    "sourcePage": 210,
+    "explanation": "Classe abstrata"
+  }
+]

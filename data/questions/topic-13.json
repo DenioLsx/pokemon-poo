@@ -1,0 +1,74 @@
+[
+  {
+    "text": "O que permite o polimorfismo?",
+    "options": [
+      "Proibir métodos",
+      "Impedir extensões",
+      "Comportamentos diferentes para um mesmo método ou interface",
+      "Eliminar objetos"
+    ],
+    "correct": 2,
+    "sourcePage": 200,
+    "explanation": "Comportamentos diferentes para um mesmo método ou interface"
+  },
+  {
+    "text": "Mudar apenas o retorno caracteriza sobrecarga?",
+    "options": [
+      "Somente com int",
+      "Não",
+      "Somente com public",
+      "Sim"
+    ],
+    "correct": 1,
+    "sourcePage": 203,
+    "explanation": "Não"
+  },
+  {
+    "text": "Qual diferença pode caracterizar sobrecarga?",
+    "options": [
+      "Apenas comentários",
+      "Quantidade de parâmetros",
+      "Apenas retorno",
+      "Apenas acesso"
+    ],
+    "correct": 1,
+    "sourcePage": 203,
+    "explanation": "Quantidade de parâmetros"
+  },
+  {
+    "text": "Qual mecanismo representa polimorfismo estático?",
+    "options": [
+      "Composição",
+      "Agregação",
+      "Sobrescrita",
+      "Sobrecarga"
+    ],
+    "correct": 3,
+    "sourcePage": 105,
+    "explanation": "Sobrecarga"
+  },
+  {
+    "text": "Qual mecanismo representa polimorfismo dinâmico?",
+    "options": [
+      "Sobrecarga",
+      "Compilação de arquivos",
+      "Instalação",
+      "Sobrescrita"
+    ],
+    "correct": 3,
+    "sourcePage": 105,
+    "explanation": "Sobrescrita"
+  },
+  {
+    "text": "Qual benefício é associado ao polimorfismo?",
+    "options": [
+      "Duplicação obrigatória",
+      "Acoplamento obrigatório",
+      "Ausência de métodos",
+      "Flexibilidade e extensibilidade"
+    ],
+    "correct": 3,
+    "sourcePage": 200,
+    "explanation": "Flexibilidade e extensibilidade"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Qual multiplicidade representa exatamente uma instância?",
+    "options": [
+      "1..*",
+      "1",
+      "0..1",
+      "*"
+    ],
+    "correct": 1,
+    "sourcePage": 132,
+    "explanation": "1"
+  },
+  {
+    "text": "Qual multiplicidade representa zero ou uma?",
+    "options": [
+      "1",
+      "1..*",
+      "2",
+      "0..1"
+    ],
+    "correct": 3,
+    "sourcePage": 132,
+    "explanation": "0..1"
+  },
+  {
+    "text": "Qual multiplicidade representa uma ou mais?",
+    "options": [
+      "0",
+      "0..1",
+      "1",
+      "1..*"
+    ],
+    "correct": 3,
+    "sourcePage": 132,
+    "explanation": "1..*"
+  },
+  {
+    "text": "Qual símbolo representa zero ou mais?",
+    "options": [
+      "1",
+      "2",
+      "0..1",
+      "*"
+    ],
+    "correct": 3,
+    "sourcePage": 132,
+    "explanation": "*"
+  },
+  {
+    "text": "Qual símbolo representa agregação?",
+    "options": [
+      "Losango vazado",
+      "Triângulo preenchido",
+      "Círculo",
+      "Losango cheio"
+    ],
+    "correct": 0,
+    "sourcePage": 138,
+    "explanation": "Losango vazado"
+  },
+  {
+    "text": "Qual símbolo representa composição?",
+    "options": [
+      "Losango cheio",
+      "Linha simples",
+      "Círculo",
+      "Losango vazio"
+    ],
+    "correct": 0,
+    "sourcePage": 142,
+    "explanation": "Losango cheio"
+  }
+]

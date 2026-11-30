@@ -1,0 +1,34 @@
+{
+    "boulder": {
+        "name": "Boulder",
+        "trainer": "brock"
+    },
+    "cascade": {
+        "name": "Cascade",
+        "trainer": "misty"
+    },
+    "thunder": {
+        "name": "Thunder",
+        "trainer": "surge"
+    },
+    "rainbow": {
+        "name": "Rainbow",
+        "trainer": "erika"
+    },
+    "soul": {
+        "name": "Soul",
+        "trainer": "koga"
+    },
+    "marsh": {
+        "name": "Marsh",
+        "trainer": "sabrina"
+    },
+    "volcano": {
+        "name": "Volcano",
+        "trainer": "blaine"
+    },
+    "earth": {
+        "name": "Earth",
+        "trainer": "giovanni"
+    }
+}

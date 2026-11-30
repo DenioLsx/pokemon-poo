@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Qual tipo de expressão o if avalia?",
+    "options": [
+      "Classe abstrata",
+      "Somente decimal",
+      "Somente String",
+      "Booleana"
+    ],
+    "correct": 3,
+    "sourcePage": 25,
+    "explanation": "Booleana"
+  },
+  {
+    "text": "Qual instrução evita execução em cascata no switch tradicional?",
+    "options": [
+      "break",
+      "new",
+      "import",
+      "static"
+    ],
+    "correct": 0,
+    "sourcePage": 26,
+    "explanation": "break"
+  },
+  {
+    "text": "Qual cláusula funciona como o else no switch?",
+    "options": [
+      "default",
+      "class",
+      "void",
+      "case"
+    ],
+    "correct": 0,
+    "sourcePage": 26,
+    "explanation": "default"
+  },
+  {
+    "text": "Qual bloco executa quando idade >= 18 é falso?",
+    "options": [
+      "else",
+      "main obrigatoriamente",
+      "import",
+      "if verdadeiro"
+    ],
+    "correct": 0,
+    "sourcePage": 25,
+    "explanation": "else"
+  },
+  {
+    "text": "O material recomenda chaves mesmo com uma instrução?",
+    "options": [
+      "Não",
+      "Somente em classes",
+      "Somente no switch",
+      "Sim"
+    ],
+    "correct": 3,
+    "sourcePage": 25,
+    "explanation": "Sim"
+  },
+  {
+    "text": "Quando o switch apresentado é apropriado?",
+    "options": [
+      "Declarar pacotes",
+      "Capturar exceções",
+      "Uma variável e múltiplos valores fixos",
+      "Criar objetos"
+    ],
+    "correct": 2,
+    "sourcePage": 26,
+    "explanation": "Uma variável e múltiplos valores fixos"
+  }
+]

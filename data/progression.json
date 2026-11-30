@@ -1,0 +1,21 @@
+{
+    "maxLevel": 100,
+    "hpBase": 20,
+    "hpPerLevel": 4,
+    "damageBase": 10,
+    "damagePerLevel": 2,
+    "xpCurve": {
+        "base": 60,
+        "factor": 5,
+        "exponent": 1.3
+    },
+    "xp": {
+        "correct": 10,
+        "wild": 20,
+        "trainer": 30,
+        "gym": 100,
+        "elite": 200,
+        "champion": 500
+    },
+    "repeatMultiplier": 0.5
+}

@@ -1,0 +1,10 @@
+﻿{
+    "private":  true,
+    "name":  "pokemon-study",
+    "version":  "1.0.0",
+    "type":  "module",
+    "scripts":  {
+                    "download:sprites":  "node scripts/download-sprites.js",
+                    "validate":  "node scripts/validate-data.js"
+                }
+}

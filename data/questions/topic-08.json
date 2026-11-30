@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Qual prefixo convencional de getter para nome?",
+    "options": [
+      "put",
+      "set",
+      "new",
+      "get"
+    ],
+    "correct": 3,
+    "sourcePage": 122,
+    "explanation": "get"
+  },
+  {
+    "text": "Qual prefixo convencional para getter booleano ligado?",
+    "options": [
+      "void",
+      "is",
+      "new",
+      "set"
+    ],
+    "correct": 1,
+    "sourcePage": 122,
+    "explanation": "is"
+  },
+  {
+    "text": "Qual método altera nome no exemplo?",
+    "options": [
+      "getNome",
+      "setNome",
+      "main",
+      "isLigado"
+    ],
+    "correct": 1,
+    "sourcePage": 122,
+    "explanation": "setNome"
+  },
+  {
+    "text": "Qual modificador indica visibilidade privada?",
+    "options": [
+      "static",
+      "private",
+      "void",
+      "public"
+    ],
+    "correct": 1,
+    "sourcePage": 100,
+    "explanation": "private"
+  },
+  {
+    "text": "Qual retorno aparece no setter setNome?",
+    "options": [
+      "int",
+      "String",
+      "boolean",
+      "void"
+    ],
+    "correct": 3,
+    "sourcePage": 122,
+    "explanation": "void"
+  },
+  {
+    "text": "Qual método retorna o nome?",
+    "options": [
+      "setNome()",
+      "isLigado()",
+      "getNome()",
+      "close()"
+    ],
+    "correct": 2,
+    "sourcePage": 122,
+    "explanation": "getNome()"
+  }
+]
